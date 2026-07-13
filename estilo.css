@@ -60,7 +60,7 @@
 .contenedor{
     width: 250px;
     height: 110px;
-    border: 2px solid grey;
+    border: 1px solid grey;
     border-radius: 5px;
     padding: 10px 15px;
     color: white;
